@@ -23,7 +23,7 @@ An AI cyber-safety suite for India, shipping as a Manifest V3 Chrome extension. 
 `React` · `Chrome MV3` · `Gemini` · `bilingual EN/HI`
 
 **[TRAMAC](https://github.com/Unknown-fig/TRAMAC)** · [play in browser](https://unknown-fig.github.io/TRAMAC/)
-A browser racing game: twelve licensed GLB car bodies, a paint and tune studio, two original spline-built circuits and a lap clock. Three.js + Vite, fully static. Fixed 120 Hz physics with an accumulator, so handling is frame-rate independent, and a generic adapter that makes twelve unrelated GLB exports behave as one rig.
+A browser racing game: twelve licensed GLB car bodies, a paint and tune studio, five original spline-built circuits and a lap clock. Three.js + Vite, fully static. Fixed 120 Hz physics with an accumulator, so handling is frame-rate independent, and a generic adapter that makes twelve unrelated GLB exports behave as one rig.
 `Three.js` · `WebGL` · `custom physics` · `MIT`
 
 **[SpatialLens 3D](https://github.com/Unknown-fig/Spatial-Storyteller)**
