@@ -26,6 +26,10 @@ An AI cyber-safety suite for India, shipping as a Manifest V3 Chrome extension. 
 A browser racing game: twelve licensed GLB car bodies, a paint and tune studio, five original spline-built circuits and a lap clock. Three.js + Vite, fully static. Fixed 120 Hz physics with an accumulator, so handling is frame-rate independent, and a generic adapter that makes twelve unrelated GLB exports behave as one rig.
 `Three.js` · `WebGL` · `custom physics` · `MIT`
 
+**[Stockie](https://github.com/Unknown-fig/Stockie)**
+A free, no-signup NSE market-structure terminal: scans every NSE-listed stock, scores the shape of each move 0–100, draws the order block behind it and prints three long and three short ideas with entry, stop and targets. After the close it grades every published pick in a paper ledger, and the whole terminal runs locally on Node with no dependencies to install.
+`Node.js` · `market structure` · `paper trading` · `no-signup`
+
 **[SpatialLens 3D](https://github.com/Unknown-fig/Spatial-Storyteller)**
 Turns any image into an interactive 2.5D displacement scene with live computer-vision telemetry. Florence-2 and Depth Anything v2 run locally in a web worker through transformers.js, on WebGPU with a WASM fallback — no backend, and fully offline after first load.
 `React` · `TypeScript` · `transformers.js` · `WebGPU`
@@ -63,4 +67,4 @@ A streaming-first audio client that buffers in memory from YouTube Music's CDN, 
 
 ## Elsewhere
 
-[Portfolio](https://unknown-fig.github.io/portfolio/) · [GitHub](https://github.com/Unknown-fig)
+[Portfolio](https://unknown-fig.github.io/) · [GitHub](https://github.com/Unknown-fig)
